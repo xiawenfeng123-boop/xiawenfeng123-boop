@@ -12,6 +12,6 @@ Enterprise Java and workflow engineer with 20 years of experience building large
 |---|---|
 | [code-review-notes](https://github.com/xiawenfeng123-boop/code-review-notes) | Annotated code review samples (Java / Python / MQL5) with reasoning |
 | [sso-ldap-workflow-demo](https://github.com/xiawenfeng123-boop/sso-ldap-workflow-demo) | Sanitized Spring Boot SSO + LDAP + workflow service demo |
-| [mql4-ea-samples](https://github.com/xiawenfeng123-boop/mql4-ea-samples) | Sample MT4 expert advisors with a reproducible backtest harness |
+| [mql4-ea-samples](https://github.com/xiawenfeng123-boop/mql4-ea-samples) | Readable sample MT4 expert advisors with documented backtest conventions |
 
 Contact: xwfboy@126.com
